@@ -36,6 +36,20 @@ O modelo opera sobre um grid 2D com as seguintes regras de transição, atualiza
    ```
 4. As figuras dos dias 1, 20, 50 e 100, bem como a curva epidêmica, estarão disponíveis na pasta `figuras/`.
 
+### Evolução Espacial da Epidemia
+
+![Dia 1](figuras/figura_dia_1.png)
+
+![Dia 20](figuras/figura_dia_20.png)
+
+![Dia 50](figuras/figura_dia_50.png)
+
+![Dia 100](figuras/figura_dia_100.png)
+
+### Curva de Contágio
+
+![Curvas SIR](figuras/figura_curvas.png)
+
 ## Documentação e Links Importantes
 - [Acesso aos Prompts de IA](prompts_ia.txt)
 - [Acesso ao Artigo Científico - PDF](artigo_final.pdf)
