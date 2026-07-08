@@ -7,8 +7,8 @@ Repositório dedicado ao projeto da disciplina de Autômatos Celulares. Este pro
 - `modelo_sir.py`: Contém a lógica orientada a objetos do Autômato Celular, implementada com otimização em matrizes.
 - `gerar_figuras.py`: Script responsável por executar a simulação e gerar os mapas de calor (heatmaps) espaciais e os gráficos das curvas de contágio.
 - `figuras/`: Diretório onde as figuras geradas na simulação são salvas.
-- `prompts_ia.md`: Histórico completo das interações com a IA utilizadas como assistência durante a ideação e desenvolvimento.
-- `artigo_final.pdf`: Artigo científico formatado (estilo Nature/Science) detalhando a metodologia e os resultados da simulação. *(A ser adicionado)*
+- `prompts.txt`: Histórico completo das interações com a IA utilizadas como assistência durante a ideação e desenvolvimento.
+- `Artigo.pdf`: Artigo científico formatado (estilo Nature/Science) detalhando a metodologia e os resultados da simulação. *(A ser adicionado)*
 
 ## Tecnologias e Bibliotecas Utilizadas
 - **Python 3**
@@ -51,8 +51,8 @@ O modelo opera sobre um grid 2D com as seguintes regras de transição, atualiza
 ![Curvas SIR](figuras/figura_curvas.png)
 
 ## Documentação e Links Importantes
-- [Acesso aos Prompts de IA](prompts_ia.txt)
-- [Acesso ao Artigo Científico - PDF](artigo_final.pdf)
+- [Acesso aos Prompts de IA](prompts.txt)
+- [Acesso ao Artigo Científico - PDF](Artigo.pdf)
 
 ---
 **Autor**: Desenvolvido por Rodrigo Jose Sousa Santana, Desenvolvedor de Sistemas e graduando em Bacharelado em Sistemas de Informação na Universidade Federal Rural de Pernambuco (UFRPE).
