@@ -1,0 +1,58 @@
+---------
+prompt 1:
+---------
+
+Estou trabalhando em um projeto para a disciplina de Autômatos Celulares do curso de Computação. Preciso fazer os seguintes passos:
+
+Criar o repositório público no GitHub com a organização de arquivos sugerida.
+Salvar todas as interações com IAs no arquivo prompts_ia.md ou .txt.
+Programar a lógica do autômato celular bidimensional no arquivo programa.py.
+Criar o script gerar_figuras.py para salvar as imagens da simulação como figuras.png.
+Escrever o artigo científico em formato Nature ou Science, contendo entre 2 e 6 páginas.
+Insirir o link do seu GitHub e o link de acesso aos prompts de IA no texto do artigo.
+fazer o upload de todos os códigos e do artigo finalizado (PDF) no GitHub.
+
+O tema escolhido foi o Modelo SIR Baseado em Autômatos Celulares para Simulação de Epidemias. o  projeto será implementado com base nesse tema.
+
+primeiro preciso focar na implementação em código do sistema e após isso escrever o artigo. então me ajude com a implementação em PYTHON. 
+
+a implementação em python deve seguir esses conceitos e regras:
+
+A Lógica do Autômato Celular (O Modelo)
+Os autômatos celulares bidimensionais funcionam através de uma grade (matriz) onde o estado de uma célula no tempo t depende do estado de seus 
+vizinhos no tempo t-1. O material de Princeton mostra que é necessário ter uma matriz para o estado atual e outra para o histórico (estado anterior) 
+para fazer a atualização correta.
+
+As Regras do Sistema:
+Suscetível (0): Célula saudável. Se tiver 1 ou mais vizinhos Infectados, tem uma probabilidade p de se tornar Infectada no próximo turno.
+Infectado (1): Célula doente. Permanece doente por d turnos (ex: 5 turnos). Após isso, torna-se Recuperada.
+Recuperado (2): Imune. Não pega a doença novamente e não transmite.
+Dica de Otimização: O material de Princeton alerta sobre problemas de lentidão. Um loop mal otimizado checando vizinhos no grid inteiro repetidamente 
+pode fazer o tempo de execução saltar para horas. Ao implementar em Python, use a biblioteca numpy e verifique apenas a vizinhança imediata de cada célula 
+(Distância de Manhattan ou Vizinhança de Moore).
+
+Use matrizes 2D (numpy.zeros para iniciar o grid).
+Coloque alguns "pacientes zero" (células com valor 1 no meio da matriz cheia de zeros).
+Crie um loop que representará o tempo (ex: 100 dias/iterações). A cada iteração, aplique as regras descritas no Passo 2 e salve o novo estado da matriz.
+
+gerar_figuras.py:
+Importe o programa.py e use a biblioteca matplotlib para gerar gráficos do tipo heatmap (mapa de calor) para mostrar a matriz no Dia 1, Dia 20, Dia 50, etc.
+Salve essas imagens como figuras.png.
+
+---------
+prompt 2:
+---------
+
+gere o arquivo md para apresentar o projeto
+
+
+---------
+prompt 3:
+---------
+
+Agora irei focar na parte do artigo cientifico do projeto. O artigo terá o padrão cientifico (modelo Nature 'Scientific Report' ou Science) explicando por 
+que seu código é relevante e para quê ele serve, e deverá possuir a seguinte estrutura:
+
+Resumo; introdução; Referencial teórico; metodologia; resultados e discussões; conclusão.
+
+Terá que ter no máximo 6 páginas. Preciso que você me auxilie nesse processo de construção do artigo
