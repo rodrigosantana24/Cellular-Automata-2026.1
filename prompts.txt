@@ -43,16 +43,4 @@ Salve essas imagens como figuras.png.
 prompt 2:
 ---------
 
-gere o arquivo md para apresentar o projeto
-
-
----------
-prompt 3:
----------
-
-Agora irei focar na parte do artigo cientifico do projeto. O artigo terá o padrão cientifico (modelo Nature 'Scientific Report' ou Science) explicando por 
-que seu código é relevante e para quê ele serve, e deverá possuir a seguinte estrutura:
-
-Resumo; introdução; Referencial teórico; metodologia; resultados e discussões; conclusão.
-
-Terá que ter no máximo 6 páginas. Preciso que você me auxilie nesse processo de construção do artigo
+gere o arquivo README.md para apresentar o projeto, contendo as informações sobre o tema, acrescentando as imagens dos resultados e como executar o projeto.
