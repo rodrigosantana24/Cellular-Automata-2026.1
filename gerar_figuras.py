@@ -1,7 +1,7 @@
 import matplotlib.pyplot as plt
 import matplotlib.colors as mcolors
 import os
-from programa import AutomatoSIR
+from modelo_sir import AutomatoSIR
 
 """/* Gera figuras e curvas da simulação SIR. */"""
 
@@ -49,6 +49,6 @@ plt.ylabel('População (Células)')
 plt.legend()
 plt.grid(True, linestyle='--', alpha=0.6)
 
-plt.savefig('imagens/figura_curvas.png', dpi=300, bbox_inches='tight')
+plt.savefig('figuras/figura_curvas.png', dpi=300, bbox_inches='tight')
 plt.close()
 print("Gráfico de curvas populacionais salvo com sucesso!")
